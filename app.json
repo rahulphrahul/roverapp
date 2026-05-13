@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "RoverApp",
+    "slug": "roverapp",
+    "orientation": "landscape",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      "expo-screen-orientation"
+    ],
+    "android": {
+      "package": "com.roverapp.controller",
+      "permissions": [
+        "BLUETOOTH",
+        "BLUETOOTH_ADMIN",
+        "BLUETOOTH_SCAN",
+        "BLUETOOTH_CONNECT",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.roverapp.controller",
+      "infoPlist": {
+        "NSBluetoothAlwaysUsageDescription": "Bluetooth access is required to connect to the RC car controller.",
+        "NSBluetoothPeripheralUsageDescription": "Bluetooth access is required to connect to the RC car controller."
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+node_modules
+.expo
+.expo-shared
+dist
+build
+coverage
+*.log
+*.keystore
+android/.gradle
+ios/Pods
+ios/build
